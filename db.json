@@ -1,0 +1,168 @@
+{
+  "products": [
+    {
+      "id": "prod-hd1",
+      "name": "Allo Air Pro Headphones",
+      "sku": "ALLO-AIR-HD-01",
+      "price": 299,
+      "description": "Lossless professional over-ear headphones with active noise cancellation and spatial audio.",
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "prod-chg2",
+      "name": "Allo Charge Ultra Duo",
+      "sku": "ALLO-CHG-UD-02",
+      "price": 89,
+      "description": "140W Dual-port GaN fast charger with intelligent power allocation and real-time status display.",
+      "imageUrl": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "prod-key3",
+      "name": "Allo Keylight Matrix",
+      "sku": "ALLO-KEY-MX-03",
+      "price": 149,
+      "description": "Ultra-thin studio-grade keylight with dynamic temperature controls (2900K-7000K) and web app controls.",
+      "imageUrl": "https://images.unsplash.com/photo-1626908013351-800ddd734b8a?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "prod-mat4",
+      "name": "Allo Desk Mat Minimalist",
+      "sku": "ALLO-MAT-MN-04",
+      "price": 39,
+      "description": "Full-grain vegan leather water-resistant desk mat crafted with premium stitching and organic non-slip backing.",
+      "imageUrl": "https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?w=500&auto=format&fit=crop&q=80"
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "wh-sfo",
+      "name": "San Francisco East Coast Hub (SFO-1)",
+      "location": "California, USA"
+    },
+    {
+      "id": "wh-ams",
+      "name": "Amsterdam Logistics Center (AMS-1)",
+      "location": "Noord-Holland, Netherlands"
+    },
+    {
+      "id": "wh-sin",
+      "name": "Singapore Central Distribution (SIN-1)",
+      "location": "Central Region, Singapore"
+    }
+  ],
+  "stocks": [
+    {
+      "productId": "prod-hd1",
+      "warehouseId": "wh-sfo",
+      "totalUnits": 11,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-hd1",
+      "warehouseId": "wh-ams",
+      "totalUnits": 5,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-hd1",
+      "warehouseId": "wh-sin",
+      "totalUnits": 2,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-chg2",
+      "warehouseId": "wh-sfo",
+      "totalUnits": 20,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-chg2",
+      "warehouseId": "wh-ams",
+      "totalUnits": 10,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-chg2",
+      "warehouseId": "wh-sin",
+      "totalUnits": 8,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-key3",
+      "warehouseId": "wh-sfo",
+      "totalUnits": 1,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-key3",
+      "warehouseId": "wh-ams",
+      "totalUnits": 4,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-key3",
+      "warehouseId": "wh-sin",
+      "totalUnits": 3,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-mat4",
+      "warehouseId": "wh-sfo",
+      "totalUnits": 50,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-mat4",
+      "warehouseId": "wh-ams",
+      "totalUnits": 25,
+      "reservedUnits": 0
+    },
+    {
+      "productId": "prod-mat4",
+      "warehouseId": "wh-sin",
+      "totalUnits": 15,
+      "reservedUnits": 0
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-VUN4CD1",
+      "productId": "prod-hd1",
+      "warehouseId": "wh-sfo",
+      "quantity": 1,
+      "status": "confirmed",
+      "createdAt": "2026-05-24T09:21:49.401Z",
+      "expiresAt": "2026-05-24T09:31:49.401Z"
+    }
+  ],
+  "idempotencyRecords": [
+    {
+      "key": "ik_r_prod-hd1_wh-sfo_1_1779614508984",
+      "statusCode": 201,
+      "response": {
+        "id": "res-VUN4CD1",
+        "productId": "prod-hd1",
+        "warehouseId": "wh-sfo",
+        "quantity": 1,
+        "status": "confirmed",
+        "createdAt": "2026-05-24T09:21:49.401Z",
+        "expiresAt": "2026-05-24T09:31:49.401Z"
+      },
+      "createdAt": "2026-05-24T09:21:49.401Z"
+    },
+    {
+      "key": "ik_c_res-VUN4CD1",
+      "statusCode": 200,
+      "response": {
+        "id": "res-VUN4CD1",
+        "productId": "prod-hd1",
+        "warehouseId": "wh-sfo",
+        "quantity": 1,
+        "status": "confirmed",
+        "createdAt": "2026-05-24T09:21:49.401Z",
+        "expiresAt": "2026-05-24T09:31:49.401Z"
+      },
+      "createdAt": "2026-05-24T09:23:06.214Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Allo Inventory & Reservation",
+  "description": "An inventory and order-fulfillment reservation platform for multi-warehouse retail and D2C brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
