@@ -4,7 +4,10 @@ An inventory-control and order-fulfillment platform built for multi-warehouse re
 
 ---
 
-## 🛠️ How to Run the App (Locally & Production)
+##  Live Demo
+https://allo-inventory-reservation-seven.vercel.app/
+
+##  How to Run the App (Locally & Production)
 
 Highly compatible with standard node development engines:
 
@@ -43,7 +46,7 @@ To reset to original seeded listings of Allo inventory items and warehouses, cli
 
 ---
 
-## 🧠 Core Engineering Specs
+##  Core Engineering Specs
 
 ### 1. Concurrency-Safe Allocations (Preventing Race Conditions)
 Retail and D2C brands experience massive spikes during high-demand product drops. Standard reads and subsequent updates with asynchronous database hops introduce race conditions where two threads read the same stock levels and double-book a single unit.
@@ -67,7 +70,7 @@ Unreliable mobile network connections cause checkout clients to frequently re-su
 
 ---
 
-## ⚖️ Trade-offs & Future Architectures
+##  Trade-offs & Future Architectures
 
 * **Scaling Horizontally (Multi-Instance Replicas):** 
   * *Current Choice:* Synchronous synchronous blocks are perfectly concurrency-safe inside single-instance runtimes (like the Google Cloud Run sandbox container).
