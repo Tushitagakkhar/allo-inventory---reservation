@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "vite build && tsc -p tsconfig.server.json",
-    "start": "node dist/server.js",
+    "build": "vite build",
     "clean": "rm -rf dist"
   },
   "dependencies": {
@@ -27,7 +26,6 @@
     "@types/node": "^22.14.0",
     "@types/pg": "^8.11.6",
     "autoprefixer": "^10.4.21",
-    "esbuild": "^0.25.0",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.21.0",
     "typescript": "~5.8.2"
